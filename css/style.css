@@ -1,0 +1,29 @@
+/*Incluir estilos aquí */
+
+/* Override de estilos comunes */
+h4 {
+    margin: 0;
+}
+
+/* Override de estilos para validaciones */
+.is-valid {
+    color: #28A745 !important;
+    border-color: #28A745 !important;
+    border: 2px solid !important;
+}
+
+/* Mejoras visuales para spinner */
+.spinner-border {
+    width: 6rem;
+    height: 6rem;
+}
+
+.spinner {
+    z-index: 1050;
+
+}
+
+/* Mejoras para toast */
+.toast {
+    z-index: 1050;
+}
